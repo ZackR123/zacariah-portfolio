@@ -4,7 +4,12 @@ import Hero from './sections/Hero'
 import Skills from './sections/Skills'
 import Projects from './sections/Projects'
 import Experience from './sections/Experience'
+import Education from './sections/Education'
+import Resume from './sections/Resume'
+import Contact from './sections/Contact'
+import Footer from './components/Footer'
 import './App.css'
+
 
 function App() {
   return (
@@ -17,6 +22,12 @@ function App() {
         <Skills />
         <Projects />
         <Experience />
+        <Education />
+        <Resume />
+        <Contact />
+        <Footer />
+        <Navigation />
+
       </main>
     </>
   )
