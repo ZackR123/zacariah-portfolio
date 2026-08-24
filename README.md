@@ -1,16 +1,33 @@
-# React + Vite
+# Zacariah Regalado — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive personal portfolio and online resume built to showcase my software projects, technical skills, education, and professional experience.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I am an Applied Computer Science student at Northern Arizona University with experience in frontend development, full-stack web applications, API integration, databases, and collaborative software development.
 
-## React Compiler
+Expected graduation: May 2027.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Featured Projects
 
-## Expanding the ESLint configuration
+- Employee Database Management System — Collaborative PERN-stack application with JWT authentication, role-based authorization, protected routes, employee management, search, sorting, and dashboard statistics.
+- Antler Business Website — Responsive storefront in development for presenting and managing antler products.
+- Bay Wheels User Analysis — SQL and Tableau analysis comparing Ford GoBike and Lyft Bay Wheels rider behavior.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Built With
+
+- React
+- Vite
+- JavaScript
+- CSS
+- Git and GitHub
+
+## Local Development
+
+Clone the repository and install its dependencies:
+
+```bash
+git clone https://github.com/ZackR123/zacariah-portfolio.git
+cd zacariah-portfolio
+npm install
+npm run dev

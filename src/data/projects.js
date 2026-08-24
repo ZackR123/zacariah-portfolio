@@ -14,7 +14,7 @@ export const projects = [
     role:
       'Frontend lead responsible for authentication workflows, protected routes, role-based navigation, search and sorting, dashboard statistics, profile editing, API integration, testing, and final QA.',
     status: 'Completed',
-    image: null,
+    image: `${import.meta.env.BASE_URL}images/EDMS-dashboard.png`,
     github: 'https://github.com/maxwellbalmer27-ship-it/CS-3122-EDMS',
     demo: '',
     collaborative: true,
@@ -27,7 +27,7 @@ export const projects = [
     role:
       'Designing and developing the storefront, product presentation, image viewing experience, and planned product-management system.',
     status: 'In Development',
-    image: null,
+    image: `${import.meta.env.BASE_URL}images/antler-storefront.png`,
     github: 'https://github.com/ZackR123/antler-website',
     demo: '',
     collaborative: false,
