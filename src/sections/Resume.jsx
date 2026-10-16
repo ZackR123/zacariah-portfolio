@@ -1,6 +1,5 @@
 function Resume() {
-  const resumeUrl = `${import.meta.env.BASE_URL}resume/Zacariah-Regalado-Resume.pdf`
-
+  const resumeUrl = `${import.meta.env.BASE_URL}resume/Zacariah-Regalado-Resume.pdf?v=2026-10-16`;
   return (
     <section
       className="content-section"
@@ -38,8 +37,7 @@ function Resume() {
         </div>
       </div>
     </section>
-  )
+  );
 }
 
-export default Resume
-
+export default Resume;
